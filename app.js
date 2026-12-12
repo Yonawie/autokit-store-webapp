@@ -150,6 +150,82 @@ const PRODUCTS = [
     priceRub: 290,
     priceStars: 190,
     priceUsdt: 4
+  },
+  {
+    id: 11,
+    cat: "auto",
+    catLabel: "Скрипт автоматизации",
+    tag: "Новинка",
+    tagHot: true,
+    icon: "📰",
+    name: "ИИ-автопостинг в Telegram",
+    desc: "Автоматическое наполнение Telegram-канала: берёт материалы из RSS-лент или папки queue/, делает уникальный ИИ-рерайт и публикует по расписанию.",
+    features: [
+      "RSS-ленты + локальные черновики queue/*.txt",
+      "ИИ-рерайт (OpenAI, DeepSeek, OpenRouter, ProxyAPI)",
+      "Защита от дублей SQLite и inline-кнопка в посте",
+      "Режим DRY_RUN + запуск в 1 клик (start.bat)"
+    ],
+    priceRub: 990,
+    priceStars: 550,
+    priceUsdt: 11
+  },
+  {
+    id: 12,
+    cat: "auto",
+    catLabel: "Скрипт автоматизации",
+    tag: "Новинка",
+    tagHot: true,
+    icon: "🎨",
+    name: "Генератор каруселей через ИИ",
+    desc: "Превращает тему или текст в 6–10 стильных PNG-слайдов 1080×1350 (4:5) для Telegram, Instagram и VK. Работает с ИИ и полностью офлайн.",
+    features: [
+      "Генерация структуры через ИИ или офлайн из текста",
+      "Верстка 1080×1350 с переносом строк и нумерацией",
+      "3 темы оформления (dark, light, ocean) + свой фон",
+      "Бейдж, ник автора + запуск в 1 клик (start.bat)"
+    ],
+    priceRub: 1190,
+    priceStars: 650,
+    priceUsdt: 13
+  },
+  {
+    id: 13,
+    cat: "auto",
+    catLabel: "Скрипт автоматизации",
+    tag: "Хит",
+    tagHot: true,
+    icon: "🎬",
+    name: "Автомонтаж Shorts / TikTok (ffmpeg)",
+    desc: "Пакетная сборка вертикальных роликов 1080×1920 (9:16) из ваших нарезок с музыкой и размытым фоном — локально, без водяных знаков и подписок.",
+    features: [
+      "Автоформат 1080×1920 (blur-фон или кроп)",
+      "Пакетная сборка десятков роликов за один запуск",
+      "Автоматическое наложение музыки из папки music/",
+      "Локальный рендер ffmpeg + start.bat и README"
+    ],
+    priceRub: 1290,
+    priceStars: 700,
+    priceUsdt: 14
+  },
+  {
+    id: 14,
+    cat: "auto",
+    catLabel: "Скрипт автоматизации",
+    tag: "Маркетинг",
+    tagHot: false,
+    icon: "📊",
+    name: "B2B-парсер контактов в Excel",
+    desc: "Асинхронный сбор открытых контактов с сайтов компаний прямо в оформленный Excel (.xlsx): Email, телефоны, Telegram, WhatsApp и VK.",
+    features: [
+      "Email, телефоны РФ, Telegram, WhatsApp, VK, title",
+      "Очистка мусорных адресов и удаление дубликатов",
+      "Готовый .xlsx с цветной шапкой и автофильтром",
+      "Высокая скорость aiohttp + запуск через start.bat"
+    ],
+    priceRub: 790,
+    priceStars: 430,
+    priceUsdt: 9
   }
 ];
 
