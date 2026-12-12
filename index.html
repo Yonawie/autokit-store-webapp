@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>AutoKit Store — IT & AI Marketplace</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="hero">
+      <div class="brand-row">
+        <div class="brand-logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" />
+          </svg>
+        </div>
+        <div class="brand-meta">
+          <div class="brand-name">AutoKit Store</div>
+          <div class="brand-sub">Готовые боты и AI-софт</div>
+        </div>
+        <div class="trust-pill">
+          <span class="dot"></span>
+          Автовыдача 24/7
+        </div>
+      </div>
+
+      <h1 class="hero-title">Инструменты автоматизации <span class="gradient-text">в 1 клик</span></h1>
+      <p class="hero-desc">Проверенные Telegram/Discord боты и приватный ИИ-браузер Browse для Windows. Запуск через <code>start.bat</code> + инструкция.</p>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-value">8</span>
+          <span class="stat-label">IT-продуктов</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">СБП</span>
+          <span class="stat-label">и Telegram Stars</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">1 мин</span>
+          <span class="stat-label">до получения</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Search & Category Filters -->
+    <section class="controls">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="search-input" type="text" placeholder="Поиск: GPT, магазин, Discord, Browse..." autocomplete="off" />
+      </div>
+
+      <div class="chips" id="category-chips">
+        <button class="chip active" data-cat="all">Все (8)</button>
+        <button class="chip" data-cat="tg">Telegram-боты</button>
+        <button class="chip" data-cat="discord">Discord-боты</button>
+        <button class="chip" data-cat="ai">AI для Windows</button>
+      </div>
+    </section>
+
+    <!-- Products Grid -->
+    <main class="catalog" id="catalog-grid"></main>
+
+    <!-- Empty state -->
+    <div class="empty-state hidden" id="empty-state">
+      Ничего не нашлось — попробуй другой запрос.
+    </div>
+
+    <footer class="footer">
+      <div>⚡ AutoKit Store — без комиссий бирж</div>
+      <div class="footer-note">Мгновенная выдача ссылки сразу после оплаты</div>
+    </footer>
+  </div>
+
+  <!-- Product Detail Modal / Bottom Sheet -->
+  <div class="modal-backdrop hidden" id="product-modal">
+    <div class="modal-sheet">
+      <button class="modal-close" id="modal-close" aria-label="Закрыть">✕</button>
+      <div class="modal-badge-row">
+        <span class="card-cat" id="modal-cat"></span>
+        <span class="card-tag" id="modal-tag"></span>
+      </div>
+      <h2 class="modal-title" id="modal-title"></h2>
+      <p class="modal-desc" id="modal-desc"></p>
+
+      <div class="modal-features" id="modal-features"></div>
+
+      <div class="modal-price-box">
+        <div>
+          <div class="price-label">Стоимость</div>
+          <div class="price-main" id="modal-price-rub"></div>
+        </div>
+        <div class="price-alt">
+          <div id="modal-price-stars"></div>
+          <div id="modal-price-usdt"></div>
+        </div>
+      </div>
+
+      <div class="pay-actions">
+        <button class="btn-pay btn-sbp" id="btn-pay-sbp">
+          <span>Оплатить СБП / Картой РФ</span>
+          <span class="btn-sub" id="btn-sbp-amount"></span>
+        </button>
+        <button class="btn-pay btn-stars" id="btn-pay-stars">
+          <span>Оплатить Telegram Stars</span>
+          <span class="btn-sub" id="btn-stars-amount"></span>
+        </button>
+      </div>
+      <div class="modal-hint">После нажатия бот автоматически создаст счёт и выдаст ссылку сразу после оплаты.</div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
